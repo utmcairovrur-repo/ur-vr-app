@@ -1,0 +1,61 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Unity generated files
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity cache/artifacts
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.xcodeproj
+*.xcworkspace
+
+# Crash/log files
+sysinfo.txt
+*.stackdump
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS/package manager noise
+.npm/
+.yarn/
+
+# Local agent/runtime scratch
+.codex/
+.agents/
+.utmp/
+ur-controller-1.0.0_BackUpThisFolder_ButDontShipItWithYourGame/
+ur-controller-1.0.0-0.1.0-v1-IL2CPP.symbols.zip
+My project_BurstDebugInformation_DoNotShip/
+My project_BurstDebugInformation_DoNotShip/
+vr-1.0.0_BackUpThisFolder_ButDontShipItWithYourGame/
+vr-1.0.0-0.1.0-v1-IL2CPP.symbols.zip
+Assets\_Recovery\
+vr-10-0_BackUpThisFolder_ButDontShipItWithYourGame
